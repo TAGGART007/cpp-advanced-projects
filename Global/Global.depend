@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1564466323 source:c:\users\sudeep\c++\global\main.cpp
+	<iostream>
+	<math.h>
+

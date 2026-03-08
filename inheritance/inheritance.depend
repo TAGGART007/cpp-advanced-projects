@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1566885965 source:c:\users\sudeep\c++\inheritance\main.cpp
+	<iostream>
+	<iostream>
+	<conio.h>
+

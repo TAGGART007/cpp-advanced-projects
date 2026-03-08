@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1571116561 source:c:\users\sudeep\c++\calculator\main.cpp
+	<iostream>
+	"calc.cpp"
+
+1571116597 c:\users\sudeep\c++\calculator\calc.cpp
+	"calc.h"
+	<iostream>
+
+1571116359 c:\users\sudeep\c++\calculator\calc.h
+
